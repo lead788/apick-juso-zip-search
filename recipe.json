@@ -1,0 +1,54 @@
+{
+  "id": "apick-juso-zip-search",
+  "bin": "juso-zip-search",
+  "title": "도로명주소·우편번호 검색",
+  "description": "검색어로 도로명주소와 우편번호·건물명을 찾아 표로 보여 줍니다.",
+  "usage": "<파일.txt|값...>",
+  "input": {
+    "type": "lines",
+    "normalize": "keyword"
+  },
+  "options": [
+    {
+      "name": "page",
+      "help": "쪽 번호",
+      "default": "1"
+    }
+  ],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/search_juso",
+      "params": {
+        "juso": "{input}",
+        "page": "{opt.page}"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "도로명주소",
+      "path": [
+        "roadAddr"
+      ]
+    },
+    {
+      "name": "우편번호",
+      "path": [
+        "zipNo"
+      ]
+    },
+    {
+      "name": "건물명",
+      "path": [
+        "bdNm"
+      ]
+    }
+  ],
+  "rows": {
+    "path": [
+      "result"
+    ]
+  },
+  "summary": []
+}

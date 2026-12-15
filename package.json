@@ -1,0 +1,25 @@
+{
+  "name": "apick-juso-zip-search",
+  "version": "1.0.0",
+  "description": "도로명주소·우편번호 검색 — 검색어로 도로명주소와 우편번호·건물명을 찾아 표로 보여 줍니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "juso-zip-search": "bin/juso-zip-search.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/juso-zip-search.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "address",
+    "zipcode"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
